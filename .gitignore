@@ -1,0 +1,44 @@
+﻿# Secrets
+.env
+.env.*
+!.env.example
+serviceAccountKey.json
+serviceAccountKey*.json
+google-services.json
+*.pem
+*.key
+
+# Android
+.gradle/
+.kotlin/
+**/build/
+**/local.properties/
+**/.externalNativeBuild/
+**/.cxx/
+*.iml
+
+# Python
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+
+# IDE
+.idea/
+.vscode/
+
+# Temporary files
+*.zip
+*.log
+.DS_Store
+Thumbs.db
+
+# Local databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Local credentials and configuration
+apps/gradle.properties
+**/local.properties
+

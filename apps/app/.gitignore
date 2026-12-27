@@ -1,0 +1,41 @@
+@'
+# Secrets and credentials
+.env
+.env.*
+!.env.example
+serviceAccountKey.json
+serviceAccountKey*.json
+google-services.json
+*.pem
+*.key
+
+# Android / Gradle
+.gradle/
+.kotlin/
+**/build/
+**/local.properties
+**/.externalNativeBuild/
+**/.cxx/
+*.iml
+
+# Python
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+
+# IDE
+.idea/
+.vscode/
+
+# Temporary files and archives
+*.zip
+*.log
+.DS_Store
+Thumbs.db
+
+# Local databases and user data
+*.db
+*.sqlite
+*.sqlite3
+'@ | Set-Content C:\FinSightAI\.gitignore

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    
+    <!-- Shield Outline representing FinSight Security -->
+    <path
+        android:fillColor="#1538BDF8"
+        android:strokeColor="#38BDF8"
+        android:strokeWidth="3.5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M54,24 L34,34 L34,54 C34,68.8 45.2,81.3 54,84 C62.8,81.3 74,68.8 74,54 L74,34 L54,24 Z" />
+
+    <!-- Trend Arrow inside Shield symbolizing ascending growth and projections -->
+    <path
+        android:strokeColor="#BAE6FD"
+        android:strokeWidth="3.0"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M44,60 L50,52 L56,58 L64,46 L58,46 M64,46 L64,52" />
+        
+</vector>
